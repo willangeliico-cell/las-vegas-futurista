@@ -1,0 +1,37 @@
+[remap]
+
+importer="texture"
+type="CompressedTexture2D"
+uid="uid://byt6xu6nxfma3"
+path="res://.godot/imported/parceira-realista_sandalia_tecido.png-5539ad8db0a2fd3feb96c1cff88959f1.ctex"
+metadata={
+"vram_texture": false
+}
+generator_parameters={
+"md5": "63be5a363dcdbb2e63a772d09a724345"
+}
+
+[deps]
+
+source_file="res://assets/models/parceira-realista_sandalia_tecido.png"
+dest_files=["res://.godot/imported/parceira-realista_sandalia_tecido.png-5539ad8db0a2fd3feb96c1cff88959f1.ctex"]
+
+[params]
+
+compress/mode=1
+compress/high_quality=false
+compress/lossy_quality=0.7
+compress/hdr_compression=1
+compress/normal_map=0
+compress/channel_pack=0
+mipmaps/generate=true
+mipmaps/limit=-1
+roughness/mode=0
+roughness/src_normal=""
+process/fix_alpha_border=true
+process/premult_alpha=false
+process/normal_map_invert_y=false
+process/hdr_as_srgb=false
+process/hdr_clamp_exposure=false
+process/size_limit=0
+detect_3d/compress_to=1

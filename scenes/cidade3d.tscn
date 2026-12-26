@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://lasvegascidade3d"]
+
+[ext_resource type="Script" path="res://scripts/cidade3d.gd" id="1_cidade3d"]
+
+[node name="Cidade3D" type="Node3D"]
+script = ExtResource("1_cidade3d")

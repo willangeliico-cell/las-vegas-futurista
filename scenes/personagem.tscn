@@ -1,0 +1,92 @@
+[gd_scene load_steps=4 format=3 uid="uid://lasvegasperson1"]
+
+[ext_resource type="Texture2D" path="res://assets/backgrounds/cidade_las_vegas_futurista_menu.jpg" id="1_cidade"]
+[ext_resource type="Texture2D" path="res://assets/characters/personagem_principal_conceito.jpg" id="2_personagem"]
+[ext_resource type="Script" path="res://scripts/personagem.gd" id="3_script"]
+
+[node name="Personagem" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("3_script")
+
+[node name="Background" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("1_cidade")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Escurecer" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.01, 0, 0.05, 0.45)
+
+[node name="FotoPersonagem" type="TextureRect" parent="."]
+layout_mode = 1
+anchor_left = 0.58
+anchor_top = 0.06
+anchor_right = 0.96
+anchor_bottom = 0.96
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("2_personagem")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Painel" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchor_left = 0.06
+anchor_top = 0.12
+anchor_right = 0.52
+anchor_bottom = 0.9
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 28
+
+[node name="Titulo" type="Label" parent="Painel"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.85, 0.25, 1)
+theme_override_font_sizes/font_size = 72
+text = "O JOGADOR"
+autowrap_mode = 2
+
+[node name="Texto" type="Label" parent="Painel"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 36
+text = "Ele chegou à cidade com pouco dinheiro, um terno impecável e um plano: vencer a noite mais famosa de Las Vegas sem perder a cabeça.\n\nEsta é a tela de apresentação do personagem. Depois colocamos nome, dinheiro, energia e reputação aqui."
+autowrap_mode = 2
+
+[node name="Botoes" type="VBoxContainer" parent="Painel"]
+layout_mode = 2
+theme_override_constants/separation = 18
+
+[node name="BotaoEntrar" type="Button" parent="Painel/Botoes"]
+custom_minimum_size = Vector2(520, 80)
+layout_mode = 2
+theme_override_font_sizes/font_size = 34
+text = "ENTRAR NO CASSINO"
+
+[node name="BotaoVoltar" type="Button" parent="Painel/Botoes"]
+custom_minimum_size = Vector2(520, 80)
+layout_mode = 2
+theme_override_font_sizes/font_size = 34
+text = "VOLTAR AO MENU"
+
+[connection signal="pressed" from="Painel/Botoes/BotaoEntrar" to="." method="_on_botao_entrar_pressed"]
+[connection signal="pressed" from="Painel/Botoes/BotaoVoltar" to="." method="_on_botao_voltar_pressed"]

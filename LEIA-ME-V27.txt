@@ -1,0 +1,50 @@
+LAS VEGAS FUTURISTA — V27.3 (EM DESENVOLVIMENTO)
+============================================
+
+BASE
+- Continuação direta da v26.
+- Preservados os sistemas de jogo, cenas, modelos GLB, distritos, interiores,
+  empregos, negócios, relacionamentos e ciclo dia/noite.
+
+PACOTE VISUAL V27 — PERSONAGENS E ILUMINAÇÃO
+- Cópias locais de materiais humanos para ajustes sem editar os GLBs originais.
+- Pele, cabelo e lábios com resposta de luz refinada.
+- Luz quente de preenchimento e luz fria de recorte para protagonista, Luna e Dante.
+- Tonemapping filmic e ajustes de iluminação no perfil não-web.
+
+PACOTE VISUAL V27.2 — CIDADE, VIDRO E INTERIORES
+- Asfalto com rugosidade maior e normal menos agressivo para reduzir aspecto plástico.
+- Calçadas com microrelevo mais discreto.
+- Materiais das janelas com acabamento de vidro mais controlado.
+- Vidros arquitetônicos com reflexo menos cromado e emissão neon reduzida.
+- Materiais PBR dos interiores com intensidade normal ajustada pela rugosidade.
+- Vidros de vitrines/portas com transparência e camada de reflexo equilibradas.
+- Reflection Probe dos interiores com box projection e intensidade moderadamente maior.
+- Sem novas luzes dinâmicas de sombra ou aumento de MSAA no perfil web.
+
+VALIDAÇÃO E LIMITAÇÕES
+- Alterações feitas por edição estática dos scripts e comparação com a base v26.
+- O ambiente de trabalho não dispõe do executável Godot 4.3.
+- Portanto, importação, renderização, desempenho e regressão funcional ainda
+  precisam ser verificados no Godot 4.3 antes de considerar a v27 aprovada.
+- Comparar capturas do criador, diálogo com Luna, rua diurna/noturna e restaurante.
+
+PACOTE V27.3 — ANIMAÇÃO PROCEDURAL MAIS NATURAL
+- Protagonista: respiração sutil, pequenas oscilações de postura e estabilização
+  mais suave de pescoço/cabeça durante a caminhada e em repouso.
+- Pedestres: ciclos de repouso com fases individuais, reduzindo movimentos
+  sincronizados; braços, tronco e cabeça com amplitudes mais discretas.
+- Mantida a animação procedural existente; sem dependência de plugins ou
+  novos arquivos externos e sem alterar os modelos GLB originais.
+
+VALIDAÇÃO V27.3
+- Revisão estática do script e conferência dos nomes de ossos já mapeados.
+- O ambiente não dispõe do executável Godot 4.3; não foi possível executar
+  importação, renderização ou testes de regressão em runtime.
+- Confirmar no Godot: caminhada do protagonista, repouso, pedestres em rota,
+  interação/conversa e uso de bicicleta/patinete (que reutiliza pose esquelética).
+
+PRÓXIMO PASSO
+- Teste visual no Godot 4.3 e ajustes a partir de capturas reais.
+- Depois, avançar para expressões faciais apenas se o rig dos modelos oferecer
+  ossos faciais ou blend shapes compatíveis.

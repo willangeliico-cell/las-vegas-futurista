@@ -1,0 +1,2 @@
+CHARACTERS = personagens.
+Aqui ficam retratos e, depois, personagens recortados com fundo transparente.

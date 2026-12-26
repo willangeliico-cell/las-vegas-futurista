@@ -1,0 +1,132 @@
+LICENÇAS DOS ASSETS — Las Vegas Futurista
+==========================================
+
+Personagem "parceira" (assets/models/parceira-realista.glb)
+------------------------------------------------------------
+Gerada com o MPFB 2 (MakeHuman Plugin for Blender) 2.0.18,
+extensão oficial: https://extensions.blender.org/add-ons/mpfb/
+Código-fonte: https://github.com/makehumancommunity/mpfb2 (GPL)
+Asset packs: https://static.makehumancommunity.org/assets/assetpacks/
+
+Packs utilizados e licenças:
+- MakeHuman system assets — CC0 (olhos, dentes, língua, base)
+- Skins 01 — CC0 (pele "toigo_light_skin_female_bronze_with_makeup")
+- Eyebrows 01 — CC0 (sobrancelhas Mindfront)
+- Eyelashes 01 — CC0 (cílios Mindfront)
+- Hair 02 — CC-BY (cabelo "elvs_lady_hippy_hair", de Elvaerwyn)
+- Shirts 03 — CC-BY (top "punkduck_v_neck_top", recolorido verde-oliva)
+- Pants 02 — CC-BY (jeans "elvs_jeans_straight_leg", de Elvaerwyn, recolorido claro)
+- Shoes 02 — CC-BY (sandália "dressupdoc_sandals1", recolorida branca)
+
+CC0: domínio público, uso comercial livre sem atribuição obrigatória.
+CC-BY: uso comercial permitido com atribuição aos autores acima
+(MakeHuman Community / autores dos packs, conforme listados).
+
+A personagem é original, gerada parametricamente; não reproduz o rosto
+nem a identidade de nenhuma pessoa real. O visual geral (cabelo loiro
+longo, blusa verde-oliva, jeans claro, sandália branca) segue referência
+enviada pelo usuário.
+
+Demais modelos (personagem principal, carro, prédios, palmeira):
+modelados originalmente para este projeto no Blender.
+
+Protagonista (assets/models/protagonista-realista.glb)
+-------------------------------------------------------
+Gerado com o MPFB 2 (MakeHuman Plugin for Blender) 2.0.18,
+mesma fonte da parceira. Asset packs oficiais de
+https://static.makehumancommunity.org/assets/assetpacks/
+
+Packs utilizados e licenças:
+- MakeHuman system assets — CC0 (olhos, dentes, língua, base,
+  pele "young_caucasian_male" com barba curta pintada por nós,
+  cabelo "short01")
+- Eyebrows 01 — CC0 (sobrancelhas Mindfront)
+- Eyelashes 01 — CC0 (cílios Mindfront)
+- Suits 01 — CC0 (terno "toigo_male_suit_3", de Toigo;
+  textura clareada por nós para tingir pela cor da roupa)
+- Glasses 01 — CC0 (óculos de sol "frankyaye_glasses_library_male")
+- Shoes 02 — CC-BY (sapato oxford "mindfront_shoes_oxford_male",
+  de Mindfront, recolorido preto)
+
+Relógio dourado modelado originalmente para este projeto.
+O protagonista é original, gerado parametricamente; não reproduz
+o rosto nem a identidade de nenhuma pessoa real.
+
+Texturas PBR da cidade (assets/texturas/, versao 12)
+----------------------------------------------------
+Fonte: Poly Haven (https://polyhaven.com), biblioteca de assets
+CC0 1.0 Universal (dominio publico, uso comercial livre, sem
+atribuicao obrigatoria). Baixadas da fonte oficial via API
+(https://api.polyhaven.com), mapas Diffuse/normal (OpenGL)/
+Roughness em 2K, redimensionados e comprimidos por nos:
+- asphalt_02 — asfalto da avenida e transversais
+  (rugosidade editada por nos para aspecto molhado)
+- concrete_pavement_02 — calcadas
+- concrete_wall_004 — corpo das fachadas e troncos
+- granite_tile — piso da praca, pedra dos predios, chao base
+- marble_01 — bacia e piso interno da fonte
+- metal_plate_02 — obelisco e postes
+
+Cidade viva (versao 14)
+----------------------------------------------------
+Nenhum asset novo de terceiros. Os modelos novos sao derivados
+dos ja licenciados acima, gerados por nos no Blender
+(modelos-blender/gerar_modelos_transito.py):
+- carro_transito.glb — mesmo carro original do projeto, com as
+  malhas unidas por material para o transito.
+- pedestre_homem.glb / pedestre_mulher.glb — bases MPFB do
+  protagonista e da parceira decimadas e recoloridas em jogo
+  (mesmas licencas CC0/CC-BY listadas acima; atribuicao aos
+  autores dos packs Hair 02, Shirts 03, Pants 02 e Shoes 02).
+Os pedestres sao personagens originais gerados parametricamente.
+
+Parte visual (versao 26)
+----------------------------------------------------
+Nenhum asset novo de terceiros. Os morphs do criador de
+personagem (blend shapes: mandibula, queixo, nariz, orelhas,
+boca, cabeca, bochechas, testa, olhos, sobrancelhas, cilios,
+cabelo) foram gerados por nos no Blender
+(modelos-blender/gerar_morphs_criador.py) sobre os modelos
+MPFB ja licenciados acima (CC0/CC-BY, atribuicao mantida).
+A textura assets/models/pele_sem_barba.jpg e derivada da
+pele CC0 young_lightskinned_male_diffuse.png ja registrada.
+Piso xadrez, canteiros, floreiras e paisagismo sao gerados
+por codigo, arte original do projeto.
+
+Detalhe fino (versao 27)
+----------------------------------------------------
+Nenhum asset novo de terceiros. As texturas em
+assets/texturas_v27/ (poros de pele, trama de tecido,
+fios de cabelo, sarja, junta de calcada) sao geradas
+proceduralmente pelo projeto (arte original, sem fonte
+externa). Base: versao editada pelo diretor sobre a v26,
+com as edicoes dele preservadas.
+
+v28: texturas procedurais proprias em assets/texturas_v28/ (folhagem, grama, terra, concreto) geradas por script do projeto, sem licenca de terceiros.
+
+Personagens de biblioteca (versao 29)
+----------------------------------------------------
+Modelos regenerados no Blender a partir dos mesmos assets MPFB
+ja licenciados acima (CC0/CC-BY), com correcoes nossas:
+diffuse+alpha do cabelo/roupas da Luna restaurados da biblioteca
+(hairtex1 CC-BY de Elvaerwyn; vnecktop CC-BY; jeans CC-BY de
+Elvaerwyn; sandalia CC-BY), cabelo curto CC0, peles CC0 e olhos
+CC0 do MakeHuman com tratamento nosso (poros, esclera, loiro).
+Shape keys piscar/sorriso gerados por nos. NPCs nomeados usam os
+mesmos modelos; pedestres decimados deles.
+
+Texturas PBR de tecido (assets/texturas_v29/) - Poly Haven CC0
+(https://polyhaven.com/license), 2K redimensionadas p/ 1024:
+- poly_wool_herringbone (la do terno) - colormass, Rico Cilliers
+- cotton_jersey (algodao camisa/blusa) - colormass, Rico Cilliers
+- denim_fabric_03 (jeans) - colormass, Rico Cilliers
+- brown_leather (couro sapato/sandalia) - Rob Tuytel
+- crepe_satin (cetim da gravata) - colormass, Rico Cilliers
+
+Biblioteca baixada e conferida p/ proximas versoes (ainda nao
+embutida no jogo): MakeHuman asset packs skins02/dress01/
+system_hair_materials01/system_eye_materials01/bodyparts04/05/
+glasses01/hats01/jewelry01/arms01/cheek01/ears01/hands01/
+nose01/faceunits01/visemes01/visemes02 (CC0) e hair03/
+bodyparts06/glasses02 (CC-BY, credito aos autores dos packs),
+de https://static.makehumancommunity.org/assets/assetpacks/

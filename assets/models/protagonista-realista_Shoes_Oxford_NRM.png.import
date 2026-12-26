@@ -1,0 +1,37 @@
+[remap]
+
+importer="texture"
+type="CompressedTexture2D"
+uid="uid://derttfthi6el6"
+path="res://.godot/imported/protagonista-realista_Shoes_Oxford_NRM.png-f16f7c89ec3d1475612d2914bf42407c.ctex"
+metadata={
+"vram_texture": false
+}
+generator_parameters={
+"md5": "5f6c46e3b7cc6c9b044513924c88d288"
+}
+
+[deps]
+
+source_file="res://assets/models/protagonista-realista_Shoes_Oxford_NRM.png"
+dest_files=["res://.godot/imported/protagonista-realista_Shoes_Oxford_NRM.png-f16f7c89ec3d1475612d2914bf42407c.ctex"]
+
+[params]
+
+compress/mode=1
+compress/high_quality=false
+compress/lossy_quality=0.7
+compress/hdr_compression=1
+compress/normal_map=0
+compress/channel_pack=0
+mipmaps/generate=true
+mipmaps/limit=-1
+roughness/mode=0
+roughness/src_normal=""
+process/fix_alpha_border=true
+process/premult_alpha=false
+process/normal_map_invert_y=false
+process/hdr_as_srgb=false
+process/hdr_clamp_exposure=false
+process/size_limit=0
+detect_3d/compress_to=1

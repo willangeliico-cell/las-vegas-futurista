@@ -1,0 +1,2 @@
+BACKGROUNDS = fundos das telas.
+Aqui ficam imagens grandes de cenário: cidade, cassino, rua, hotel etc.

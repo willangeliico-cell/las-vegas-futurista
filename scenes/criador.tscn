@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://lasvegascriador26"]
+
+[ext_resource type="Script" path="res://scripts/criador.gd" id="1_criador"]
+
+[node name="Criador" type="Node3D"]
+script = ExtResource("1_criador")

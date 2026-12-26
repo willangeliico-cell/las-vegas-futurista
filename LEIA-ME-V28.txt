@@ -1,0 +1,18 @@
+LAS VEGAS FUTURISTA — v28 REPAGINADA COMPLETA
+Ordem do diretor (26/12/2026): mais real em todos os aspectos.
+
+BASE
+- Fusao da nossa v27 (detalhe fino) com a v27.4 do diretor (expressoes
+  faciais, respiracao/postura, luz quente/fria, tonemapping filmic).
+- Erro de parse da v27.4 corrigido (nome_shape com tipo).
+- Edicoes do diretor preservadas; Luna nao mudou de identidade.
+
+REPAGINADA
+- Paleta contida (saturacao 0.88), materiais foscos anti-plastico.
+- Personagens: pele/olhos/cabelo/roupas/sapatos/relogio/oculos refinados,
+  terno sem azul eletrico, criador com luz de retrato e lente longa.
+- Cidade: janelas menos confete, arbustos com textura de folhagem, grama
+  texturizada, praca dourada, montanhas e nuvens no horizonte.
+- Dialogo over-shoulder fechado no rosto (expressao aparece).
+- Interiores e menus repaginados escuro/dourado; emojis tofu removidos.
+- Texturas novas procedurais em assets/texturas_v28/ (geradas pelo projeto).

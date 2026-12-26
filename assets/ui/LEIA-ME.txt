@@ -1,0 +1,2 @@
+UI = interface.
+Aqui vão botões, ícones, molduras, moedas, cartas e outros desenhos dos menus.

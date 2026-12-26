@@ -1,0 +1,33 @@
+LAS VEGAS FUTURISTA — v27.4
+Expressões faciais e personalidade dos personagens
+
+BASE
+- Pacote completo derivado da v27.3 enviada pelo diretor.
+- Mantém o projeto Godot 4.x e os arquivos/cenas/recursos anteriores.
+- Não altera a versão publicada no GitHub Pages.
+
+ALTERAÇÕES DESTA ETAPA
+1. Adiciona registro de rigs faciais para protagonista, Luna e Dante.
+2. Usa blend shapes que já existem nos GLBs originais: mandibula, labios e sobrancelha_alta.
+3. Animação suave da mandíbula e dos lábios enquanto o personagem-alvo está em diálogo.
+4. Microexpressão de sobrancelha no protagonista enquanto escuta e nos NPCs em falas com ênfase/interrogação.
+5. Movimento sutil de cabeça e pescoço para Luna e Dante, sem substituir o rig de caminhada do protagonista.
+6. Guarda os valores originais dos blend shapes e interpola de volta ao repouso ao fechar o diálogo.
+
+LIMITAÇÕES CONHECIDAS
+- Os GLBs não incluem animações faciais prontas nem um blend shape específico de piscar; por isso esta etapa não simula piscadas artificiais.
+- A movimentação de boca é procedural e aproximada, não sincronização fonética palavra a palavra.
+- O comportamento precisa ser conferido visualmente no Godot 4.x e no build web/tablet.
+
+VALIDAÇÃO DESTA ENTREGA
+- Integridade do ZIP e estrutura do projeto conferidas.
+- Conferidos os nomes dos blend shapes nos GLBs e a presença dos pontos de integração no script.
+- Não foi possível executar o projeto no Godot neste ambiente. Portanto, a execução em runtime, a compilação GDScript e a regressão funcional permanecem pendentes.
+
+TESTE RECOMENDADO
+1. Abrir o projeto em Godot 4.3 ou superior.
+2. Executar a cena principal e iniciar um diálogo com Luna.
+3. Observar movimento de mandíbula/lábios da personagem e expressão de escuta do protagonista.
+4. Falar com Dante e verificar movimento facial e de cabeça.
+5. Fechar os diálogos e confirmar retorno suave à expressão neutra.
+6. Repetir no build web aberto no tablet.

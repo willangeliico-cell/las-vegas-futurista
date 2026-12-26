@@ -1,0 +1,18 @@
+LAS VEGAS FUTURISTA — v29 PERSONAGENS DE BIBLIOTECA
+Ordem do diretor (26/12/2026): ferramentas da biblioteca p/ realismo,
+primeiramente os personagens.
+
+O QUE MUDOU
+- Protagonista/Luna/Dante regenerados com assets MPFB/MakeHuman
+  (CC0/CC-BY): cabelo com fios e alpha em recorte (Luna loira de
+  verdade, sem capacete), pele com poros, olhos com esclera branca
+  (fim do olho vermelho), sobrancelha/cilios castanhos.
+- Luna: acessorios com skinning (cabelo/roupa acompanham o corpo);
+  blusa/jeans/sandalia com textura da biblioteca. Identidade igual.
+- Tecidos PBR Poly Haven CC0: la no terno, algodao, denim, couro,
+  cetim na gravata.
+- Expressoes: piscar e sorriso novos + mandibula/labios/sobrancelha
+  da v27.4; criador pisca e sorri leve.
+- NPCs nomeados com modelo completo e tons de pele variados;
+  pedestres/clientes regenerados com variedade.
+- Criador com luz de retrato mais suave (sem testa estourada).

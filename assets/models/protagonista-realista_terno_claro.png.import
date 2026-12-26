@@ -1,0 +1,37 @@
+[remap]
+
+importer="texture"
+type="CompressedTexture2D"
+uid="uid://t2mhvgbj7gd7"
+path="res://.godot/imported/protagonista-realista_terno_claro.png-04efa825daabc4e108160a6302363781.ctex"
+metadata={
+"vram_texture": false
+}
+generator_parameters={
+"md5": "d0a16e44589fb789b02c313c302635c2"
+}
+
+[deps]
+
+source_file="res://assets/models/protagonista-realista_terno_claro.png"
+dest_files=["res://.godot/imported/protagonista-realista_terno_claro.png-04efa825daabc4e108160a6302363781.ctex"]
+
+[params]
+
+compress/mode=1
+compress/high_quality=false
+compress/lossy_quality=0.7
+compress/hdr_compression=1
+compress/normal_map=0
+compress/channel_pack=0
+mipmaps/generate=true
+mipmaps/limit=-1
+roughness/mode=0
+roughness/src_normal=""
+process/fix_alpha_border=true
+process/premult_alpha=false
+process/normal_map_invert_y=false
+process/hdr_as_srgb=false
+process/hdr_clamp_exposure=false
+process/size_limit=0
+detect_3d/compress_to=1

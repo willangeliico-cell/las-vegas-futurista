@@ -1,0 +1,6 @@
+V26 - Revisão visual
+Extraia o ZIP e importe project.godot no Godot 4.3.
+Teste primeiro scenes/criador.tscn: selecione Roupa > Traje social, confira o retrato, preencha o nome e use Salvar e jogar. Confira o personagem na cidade e visite o restaurante.
+A revisão preserva os modelos originais e a gravata. Não adiciona novas malhas de roupa. O preset usa a camisa existente com material branco.
+Arquivos ajustados: scripts/criador.gd, estado_jogo.gd, cidade3d.gd e interior3d.gd.
+Integridade do arquivo verificada; renderização e regressão no Godot ainda não executadas.

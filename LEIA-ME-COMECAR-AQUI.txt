@@ -1,0 +1,695 @@
+LAS VEGAS FUTURISTA - VERSAO 27: DETALHE
+FINO VISUAL (base: v26 editada pelo diretor)
+============================================
+
+COMO ABRIR
+Godot > Importar > project.godot >
+Importar e Editar > Play > JOGAR.
+(Projeto guardado e testado no computador do Muse;
+entrega por fotos + relatorio, sem ZIP.)
+Na web: https://willangeliico-cell.github.io/las-vegas-futurista/
+
+NOVIDADES DA VERSAO 27 (detalhe fino)
+- Base oficial: v26 editada pelo diretor
+  (luz de retrato suave, camera de retrato,
+  pele/terno/camisa foscos, cidade menos
+  saturada, restaurante quente) preservada.
+- Pele com poros e luz suave, labios naturais,
+  olhos com brilho, cabelo com fios e brilho
+  direcional, tecido com trama e dobras, jeans
+  em sarja (protagonista, Luna, pedestres).
+- Cidade: janelas maiores e menos "confete",
+  fachadas com montantes dourados, marquise com
+  luz, tapete e balizadores na entrada, calcada
+  com juntas, carros com pintura clearcoat.
+- Interiores: mesa posta completa, booths com
+  costura, pendentes com cupula dourada, piso
+  xadrez com veios, rotulos menores.
+- Dialogo ainda mais perto dos rostos; andar
+  com tronco/pescoco mais naturais; foco de
+  gamepad dourado bem visivel nos botoes.
+- Nao publicada: publicacao fica para depois.
+
+NOVIDADES DA VERSAO 26 (parte visual)
+- Criador de personagem completo (menu >
+  PERSONAGEM): painel escuro/dourado, fundo
+  claro com luz de retrato, categorias Geral/
+  Rosto/Olhos/Sobrancelhas/Nariz/Boca/Cabelo/
+  Barba/Roupa, morphs reais do modelo (blend
+  shapes), nome/sobrenome, corpo masculino ou
+  feminino, porte, altura, pele, cores,
+  aleatorio/restaurar, girar e zoom. Escolhas
+  salvas e aplicadas na cidade e interiores;
+  save antigo carrega com o visual padrao.
+- Dialogo com camera perto dos rostos, caixa
+  escura com borda dourada e opcoes numeradas;
+  gesto de conversa e respiracao no idle.
+- HUD com painel escuro/dourado, necessidades
+  (fome/energia/diversao/social), minimapa
+  arredondado com borda dourada; menus de
+  loja/cassino/concessionaria no mesmo padrao.
+- Cidade de dia mais clara: calcada limpa,
+  fachadas de vidro azul com faixa dourada e
+  floreiras, canteiros nas calcadas, rotatorias
+  com grama/arbustos/flores; noite neon legivel.
+- Interiores claros; restaurante com piso
+  xadrez, booths vermelhos, janeloes com luz
+  do dia e pendentes dourados.
+- Perfil console/desktop com glow/MSAA/sombras
+  grandes; web leve mantida (geometria fundida,
+  sem publicar nesta versao).
+
+NOVIDADES DA VERSAO 25 (ruas organicas)
+- Saiu a grade perfeita: Strip em S leve,
+  avenidas laterais serpenteando, transversais
+  onduladas, 2 boulevards diagonais cortando a
+  cidade, 5 rotatorias e ruas residenciais
+  curvas com cul-de-sacs nos bairros.
+- A malha viaria e dado (23 ruas como curvas):
+  carro, transito, pedestres, taxi, onibus,
+  corrida, minimapa e precos usam a malha de
+  verdade (grafo com caminho mais curto).
+- Portas, paradas e spawns reposicionados
+  junto as ruas novas; save antigo migra
+  ajustando a posicao para a rua mais proxima.
+- Direcao visual nova (referencia do diretor,
+  arte original): iluminacao mais clara e
+  legivel, materiais limpos, UI em paineis
+  escuros translucidos com destaque dourado.
+  Criador de personagem detalhado fica como
+  proximo pacote visual proposto.
+- Web leve mantida (geometria fundida).
+
+NOVIDADES DA VERSAO 24 (tela preta web)
+- Causa: a cidade tinha ~9.800 objetos e
+  ~9.200 draw calls por frame; no WebGL2
+  (tablet) a geometria sumia (tela preta).
+- Web: geometria estatica fundida em 282
+  malhas (cidade) e ~101 (interiores), sem
+  glow/probe/MSAA, sombras menores, escala
+  3D 0.75, texturas ETC2 p/ tablet.
+- Tela de testes nao acusa mais falhas
+  falsas no exportado (TUDO PASSOU na web).
+- Desktop/console sem mudanca visual.
+
+NOVIDADES DA VERSAO 23 (negocios proprios)
+- COMPRAR, FINANCIAR OU ARRENDAR 8 negocios
+  da cidade: bar na Fremont, boutique na
+  Strip, oficina em Whitney, academia em
+  Summerlin, cafe em Winchester, boate
+  pequena em Downtown, lounge VIP na Strip
+  e mercado em North Las Vegas. Financiado:
+  entrada de 25% + parcela diaria por 60
+  dias. Arrendado: entrada de 10%, aluguel
+  diario mais caro e nao entra no patrimonio.
+- GESTAO DE VERDADE no celular, aba
+  Negocios: preco, qualidade, marketing,
+  horario (normal/estendido/24h), estoque,
+  contratar e demitir funcionarios (salario,
+  habilidade, humor), reformas em 3 niveis,
+  reputacao do negocio, caixa separado,
+  retirar e investir dinheiro, vender,
+  fechar e relatorio diario/semanal com
+  receita, custos, lucro e previsao.
+- ENTRAR NO SEU NEGOCIO: interior com placa
+  "SEU NEGOCIO", funcionarios com nome atras
+  do balcao, clientes andando e menu de dono.
+- EVENTOS DE DONO: cliente VIP, fiscalizacao,
+  pedido de aumento, funcionario faltou,
+  Dante abrindo negocio rival, franquia/
+  segunda unidade, socio investidor e crise
+  de caixa - cada um com escolhas e
+  consequencia financeira/social.
+- PROGRESSO E REGRESSO: imperio de negocios
+  sobe patrimonio, pontos de vida e circulos;
+  ma gestao drena caixa, vira divida com
+  juros, gera estresse e pode FALIR o
+  negocio (sem game over). Meta de vida
+  "dono de negocio" agora e de verdade:
+  imperio de $60.000.
+- TESTE WEB (so local, nada publicado):
+  exportacao HTML5 com Godot 4.3 e renderer
+  Compatibility gerou o jogo para navegador.
+  Xbox: Godot 4 nao exporta UWP/Xbox
+  oficialmente; Dev Mode aceita pacote
+  .appx/.msix. Caminhos: template comunitario
+  nao oficial, porte via ID@Xbox/empresa, ou
+  jogar a versao Web no navegador do Xbox.
+
+NOVIDADES DA VERSAO 22 (vida adulta aprofundada)
+- COMPROMISSO em estagios: conhecido ->
+  ficando -> namorando -> MORANDO JUNTO ->
+  NOIVADO -> CASAMENTO na capela ficticia
+  ($2.000 com festa). E o caminho inverso:
+  crise, separacao e DIVORCIO com partilha
+  de 30% + advogado. Parceiro(a) mora com
+  voce, aparece em casa, divide as contas
+  (quem ganha bem ajuda; quem ganha pouco
+  pesa), rotina de casal (cafe juntos,
+  conversa, noite romantica com fade, briga
+  e reconciliacao) e satisfacao do casal que
+  sobe com atencao e cai com ausencia,
+  ciume, estresse e casa suja. Satisfacao
+  no chao: o parceiro vai embora.
+- CASA DE VERDADE estilo Sims: interior da
+  moradia caminhavel (celular, aba Vida,
+  "Entrar em casa") com quarto, banheiro,
+  sala, cozinha e bar; MOVEIS compraveis
+  (cama king, chuveiro spa, cozinha, TV/
+  games, bar, sofa, mesa, jacuzzi na
+  cobertura) melhoram conforto/estilo;
+  limpeza cai com o tempo (limpar ou faxina
+  $120); RECEBER VISITA e DAR FESTA EM CASA
+  ($400) com convidados do seu circulo e
+  reputacao conforme o sucesso da festa.
+- ROTINA E EQUILIBRIO: agenda semanal
+  (equilibrio/trabalho/social/romance/
+  descanso), ESTRESSE acumulado, RESSACA
+  apos boate/festa, VICIO EM JOGO como
+  risco (apostar alimenta a compulsao;
+  terapia $300 trata), SAUDE com check-up
+  $250. Estresse/ressaca/saude mexem na
+  gorjeta do turno e no humor.
+- CIRCULO SOCIAL VIVO: os 7 personagens tem
+  relacao entre si (amizade/rivalidade),
+  FOFOCA se espalha pela rede, reputacao
+  por circulo (cassino, boate, bairro,
+  ricos) e o DANTE como rival social ativo
+  que ganha espaco se voce cair.
+- HISTORIA EMERGENTE: 9 eventos novos
+  (morar junto, pedido de casamento, ex
+  voltando, festa exclusiva, fama, crise
+  do casal, carreira x relacionamento,
+  segredo prestes a vazar, sociedade) e
+  METAS DE VIDA escolhiveis (ficar rico,
+  lenda social, casal estavel, dono de
+  negocio) com progresso e recompensa.
+
+NOVIDADES DA VERSAO 21 (simulador de vida +18)
+- NECESSIDADES estilo Sims: fome, energia,
+  higiene, diversao, social e conforto caem
+  com o tempo; humor geral no HUD e no celular
+  (aba Vida). Humor baixo corta gorjeta.
+- 7 PERSONAGENS adultos nomeados com
+  personalidade: Luna, Valentina (boate),
+  Marina (crupie), Rafael (bartender), Sofia
+  (empresaria de Henderson), Beatriz (mecanica)
+  e Diego (cantor da Fremont). Amizade,
+  romance, confianca e ciume; conversar,
+  elogiar, flertar, presente, encontro
+  (restaurante/boate/lago), namorar, terminar
+  e intimidade com consentimento e fade.
+- PROGRESSO E REGRESSO de verdade: reputacao
+  negativa (ma fama), escandalo barra de VIP,
+  divida com juros diarios, agiota em Downtown,
+  perder moradia degrau a degrau ate a rua,
+  falencia parcial sem game over e nivel de
+  vida que REGREDE (desbloqueios suspensos).
+- HISTORIA EMERGENTE: diario de vida no celular
+  e 8 eventos de escolha conforme seu estado
+  (negocio arriscado, Dante, Luna pedindo
+  compromisso, Sofia, trapaca no cassino,
+  agiota, gala dos ricos, fofoca).
+- TRACOS que evoluem com as escolhas: charmoso,
+  apostador, trabalhador, generoso, ambicioso.
+
+NOVIDADES DA VERSAO 20 (mecanica)
+- MAPA REAL DO VALE em escala jogavel (norte em
+  cima): Downtown/Fremont ao norte da Strip,
+  North Las Vegas e Nellis ao norte/nordeste,
+  Summerlin e Spring Valley a oeste (mirante
+  Red Rock), Winchester e Whitney a leste,
+  Enterprise com o Aeroporto Neon ao sul,
+  Henderson a sudeste e Boulder City + represa
+  do Lago Mead no fim da Boulder Highway.
+- RUAS E RODOVIAS com nome real: Las Vegas Blvd,
+  Charleston, Sahara, Flamingo, Tropicana,
+  Rainbow, Maryland Pkwy, I-15, US-95, I-215 e
+  Boulder Highway, com placas. Montanhas e
+  deserto com cactos ao redor do vale.
+- 11 PONTOS DE INTERESSE jogaveis (estrela no
+  mapa): show de luzes da Fremont, placa de
+  boas-vindas, voos pagos no aeroporto, barco
+  no lago de Henderson, passeio na represa,
+  autodromo de Nellis, trilha no Red Rock,
+  mercados de bairro e Parque Whitney.
+- TRANSPORTES ENTRE DISTRITOS: taxi em dois
+  passos (distrito > destino, 31 destinos),
+  onibus do vale com 10 paradas e passagem por
+  distancia, patinetes em 12 pontos e voos
+  pagos do aeroporto. Nada de teleporte gratis.
+- MISSOES E EVENTOS DO VALE: entrega Downtown >
+  Henderson, fotografar pontos famosos, passeio
+  ao Lago Mead; show da Fremont, por do sol na
+  represa e feira de Henderson.
+- DESCOBERTA DE DISTRITOS: conhecer distrito
+  novo da estilo +1; minimapa e aba Mapa do
+  celular mostram o vale inteiro.
+
+NOVIDADES DA VERSAO 19 (mecanica)
+- EMPREGOS NAS LOJAS: as 5 lojas da v18 e 4 das
+  novas tem carreira de 3 cargos com turno, gorjeta,
+  XP, promocao e falta: Neon Tech (atendente >
+  tecnico > gerente tech), Joalheria Aurora
+  (atendente > consultor de luxo > diretor Aurora),
+  Pedal Neon (mecanico > vendedor especialista >
+  dono), Mercado 24h (repositor/caixa > supervisor
+  > gerente), Barbearia Onix (ajudante > barbeiro >
+  mestre Onix), Academia Neon (instrutor > personal
+  > diretor fitness), Livraria Pagina (atendente >
+  curador > diretor cultural), Oficina Neon
+  (mecanico > chefe de oficina > dono) e
+  Imobiliaria Aurora (corretor > corretor senior >
+  diretor). Sao 15 carreiras no total; trocar de
+  emprego mantem as carreiras antigas.
+- 6 LOJAS E SERVICOS NOVOS nos bairros, com
+  fachada, porta, interior 3D, catalogo, horario e
+  efeito real: ACADEMIA NEON (treino 1x/dia, plano
+  mensal de 30 dias), FARMACIA VIDA 24H (vitaminas
+  e kits de energia para a mochila), FLORICULTURA
+  LIRIO (presentes para a Luna e pedestres),
+  LIVRARIA & MUSICA PAGINA (livros, vinis, violao),
+  OFICINA & LAVA-CAR NEON (revisao de bike, lavagem
+  e funilaria leve do carro, recarga de patinete) e
+  IMOBILIARIA AURORA (alugar apartamento, comprar a
+  Cobertura Neon, seguro moradia e decoracao).
+  Todas tambem sao destino de taxi e aparecem no
+  mapa do celular.
+- COMPRAS MAIS COMPLETAS: MOCHILA de verdade no
+  celular (aba Mochila: itens com quantidade, usar
+  comida/vitamina, presentes), PROMOCAO DO DIA
+  (-25% numa loja, gira todo dia), FIDELIDADE por
+  loja (comprar gera pontos; 60/150/300 pts =
+  -5%/-10%/-15%) e ENCOMENDA para casa de itens
+  grandes/unicos (+$40, chega no dia seguinte).
+- PRESENTES: compre flores/cesta na Floricultura e
+  entregue conversando com a Luna (afinidade) ou
+  com pedestres na rua (reputacao).
+- CLIENTES NPC dentro das lojas, andando entre
+  prateleiras e vitrines e fazendo fila no caixa;
+  mais gente nos horarios de pico (10-13h e 17-20h).
+- Historia em segundo plano, Capitulo 1 como antes.
+
+NOVIDADES DA VERSAO 18 (mecanica)
+- CIDADE EM GRADE DE RUAS: 3 avenidas paralelas
+  (Avenida Neon/Strip no centro, Avenida Comercial
+  a oeste, Avenida Aurora a leste) e 4 transversais
+  (Rua Norte, Rua do Comercio, Rua da Praca e Rua
+  Sul). Bairros com identidade: Strip dos cassinos,
+  Centro Comercial, Bairro Aurora e Zona da Praca.
+  Atravessar a pe demora de verdade: use carro,
+  taxi, onibus, bike ou patinete. HUD e bussola
+  mostram bairro e rua; minimapa mostra a grade,
+  pontos de onibus (azul), patinetes (verde),
+  seu carro e sua bike. Celular ganhou abas MAPA
+  (locais, distancias, horarios, linha de onibus)
+  e TRANSPORTE.
+- TAXI: chame pelo celular (aba Transporte) ou num
+  ponto de taxi (Praca e Strip). Preco fechado pela
+  distancia, viagem acompanhada pelas ruas, tecla P
+  pula a viagem pagando o mesmo. O relogio anda.
+- ONIBUS NEON: 8 paradas pela cidade (Cassino,
+  Centro Comercial, Pedal Neon, Praca, Bairro
+  Aurora, Joalheria, Avenida Norte e Avenida Sul).
+  Passagem barata ($12, menos com celular melhor),
+  o onibus circula de verdade entre as paradas.
+- BICICLETA tradicional ($450) e ELETRICA ($1.600)
+  na Pedal Neon Bikes (Centro Comercial): pedalar
+  com animacao, ciclovias nas avenidas laterais,
+  estacionar em qualquer lugar (marcador verde no
+  mapa). Bike comum gasta energia; e-bike e mais
+  rapida e usa bateria (recarrega na loja ou no
+  Posto Neon por $30).
+- PATINETE ELETRICO: 8 pontos verdes pela cidade,
+  $15 para desbloquear + $3 por minuto de jogo,
+  bateria propria, devolva em qualquer ponto.
+- CASSINO COM FICHAS: compre fichas no balcao,
+  jogue e troque de volta. POQUER de 5 cartas com
+  troca contra adversario, BLACKJACK (pedir, parar,
+  dobrar, natural paga 3:2), ROLETA COMPLETA
+  (vermelho/preto, par/impar, duzias e numero 36x)
+  e CACA-NIQUEIS com JACKPOT progressivo. Limite de
+  aposta sobe com seu nivel de vida. Tudo no extrato.
+- 5 LOJAS NOVAS nos bairros, com interior 3D,
+  catalogo, horario e efeito real: Neon Tech
+  Eletronicos (celular melhor = desconto em taxi/
+  onibus), Joalheria Aurora (estilo), Pedal Neon
+  Bikes, Mercado 24h (lanches para a mochila, comer
+  pelo celular na aba Vida) e Barbearia Onix
+  (visual/estilo na hora).
+- Missoes com prazos maiores para a cidade maior e
+  pontos de foto tambem nos bairros novos.
+- Historia continua em segundo plano: Capitulo 1
+  funcionando como antes, sem capitulo novo.
+
+LAS VEGAS FUTURISTA - VERSAO 17: DIRIGIR DE VERDADE (MECANICA)
+============================================
+
+COMO ABRIR
+Godot > Importar > project.godot >
+Importar e Editar > Play > JOGAR.
+(Projeto guardado e testado no computador do Muse;
+entrega por fotos + relatorio, sem ZIP.)
+
+NOVIDADES DA VERSAO 19 (mecanica)
+- EMPREGOS NAS LOJAS: as 5 lojas da v18 e 4 das
+  novas tem carreira de 3 cargos com turno, gorjeta,
+  XP, promocao e falta: Neon Tech (atendente >
+  tecnico > gerente tech), Joalheria Aurora
+  (atendente > consultor de luxo > diretor Aurora),
+  Pedal Neon (mecanico > vendedor especialista >
+  dono), Mercado 24h (repositor/caixa > supervisor
+  > gerente), Barbearia Onix (ajudante > barbeiro >
+  mestre Onix), Academia Neon (instrutor > personal
+  > diretor fitness), Livraria Pagina (atendente >
+  curador > diretor cultural), Oficina Neon
+  (mecanico > chefe de oficina > dono) e
+  Imobiliaria Aurora (corretor > corretor senior >
+  diretor). Sao 15 carreiras no total; trocar de
+  emprego mantem as carreiras antigas.
+- 6 LOJAS E SERVICOS NOVOS nos bairros, com
+  fachada, porta, interior 3D, catalogo, horario e
+  efeito real: ACADEMIA NEON (treino 1x/dia, plano
+  mensal de 30 dias), FARMACIA VIDA 24H (vitaminas
+  e kits de energia para a mochila), FLORICULTURA
+  LIRIO (presentes para a Luna e pedestres),
+  LIVRARIA & MUSICA PAGINA (livros, vinis, violao),
+  OFICINA & LAVA-CAR NEON (revisao de bike, lavagem
+  e funilaria leve do carro, recarga de patinete) e
+  IMOBILIARIA AURORA (alugar apartamento, comprar a
+  Cobertura Neon, seguro moradia e decoracao).
+  Todas tambem sao destino de taxi e aparecem no
+  mapa do celular.
+- COMPRAS MAIS COMPLETAS: MOCHILA de verdade no
+  celular (aba Mochila: itens com quantidade, usar
+  comida/vitamina, presentes), PROMOCAO DO DIA
+  (-25% numa loja, gira todo dia), FIDELIDADE por
+  loja (comprar gera pontos; 60/150/300 pts =
+  -5%/-10%/-15%) e ENCOMENDA para casa de itens
+  grandes/unicos (+$40, chega no dia seguinte).
+- PRESENTES: compre flores/cesta na Floricultura e
+  entregue conversando com a Luna (afinidade) ou
+  com pedestres na rua (reputacao).
+- CLIENTES NPC dentro das lojas, andando entre
+  prateleiras e vitrines e fazendo fila no caixa;
+  mais gente nos horarios de pico (10-13h e 17-20h).
+- Historia em segundo plano, Capitulo 1 como antes.
+
+NOVIDADES DA VERSAO 17 (mecanica: dirigir de verdade)
+- DIRECAO ARCADE de verdade: aceleracao e freio
+  progressivos, re, volante que pesa com a
+  velocidade, derrapagem com freio de mao
+  (B / Espaco / botao de toque), inclinacao da
+  carroceria, velocimetro, camera que afasta em
+  alta velocidade e farois ligaveis (F / Y / toque).
+  Controle: gatilhos aceleram/freiam, analogico
+  esquerdo vira, X = nitro. Teclado: setas/WASD,
+  Espaco freio de mao, Shift nitro.
+- CADA CARRO COM DESEMPENHO PROPRIO: velocidade
+  maxima, aceleracao, aderencia, freio e tanque.
+  SUV pesado e estavel, limusine lenta de curva,
+  hipercarro rapido e nervoso, eletrico com
+  bateria e recarga barata. Veja no catalogo da
+  concessionaria e no celular, aba Carro.
+- DANO E MULTA: bater em parede, poste ou carro
+  do transito gera dano conforme a forca; dano
+  alto = fumaca, carro fraco e puxando para o
+  lado. Batida forte ou quase atropelar = multa
+  e reputacao -2. Pedestre pula para o lado.
+- COMBUSTIVEL/BATERIA: gasta dirigindo, aviso de
+  reserva, POSTO NEON novo na avenida (perto da
+  Boate Eclipse, ponto laranja no mapa) para
+  abastecer/recarregar. Sem combustivel, guincho
+  de $150 leva a concessionaria.
+- GARAGEM E OFICINA (concessionaria ou celular,
+  aba Carro): todos os carros comprados, trocar
+  de carro ativo, consertar dano, abastecer,
+  pintura nova, vender (valor cai com dano) e
+  UPGRADES por carro: motor, freio, pneus e
+  nitro, 3 niveis cada, mudando o desempenho.
+- CORRIDA DE RUA JOGAVEL no evento das 19:00:
+  corra voce mesmo contra 3 carros num circuito
+  avenida > transversal > praca, com contagem,
+  checkpoints, posicao e premio ($800 o 1o).
+  Ou continue apostando $100 no rosa/azul.
+- Tudo salvo por carro: dano, combustivel,
+  upgrades, nitro, cor e km rodados.
+
+LAS VEGAS FUTURISTA - VERSAO 16: EMPREGOS E PROGRESSAO (MECANICA)
+============================================
+
+COMO ABRIR
+Godot > Importar > project.godot >
+Importar e Editar > Play > JOGAR.
+(Projeto guardado e testado no computador do Muse;
+entrega por fotos + relatorio, sem ZIP.)
+
+NOVIDADES DA VERSAO 19 (mecanica)
+- EMPREGOS NAS LOJAS: as 5 lojas da v18 e 4 das
+  novas tem carreira de 3 cargos com turno, gorjeta,
+  XP, promocao e falta: Neon Tech (atendente >
+  tecnico > gerente tech), Joalheria Aurora
+  (atendente > consultor de luxo > diretor Aurora),
+  Pedal Neon (mecanico > vendedor especialista >
+  dono), Mercado 24h (repositor/caixa > supervisor
+  > gerente), Barbearia Onix (ajudante > barbeiro >
+  mestre Onix), Academia Neon (instrutor > personal
+  > diretor fitness), Livraria Pagina (atendente >
+  curador > diretor cultural), Oficina Neon
+  (mecanico > chefe de oficina > dono) e
+  Imobiliaria Aurora (corretor > corretor senior >
+  diretor). Sao 15 carreiras no total; trocar de
+  emprego mantem as carreiras antigas.
+- 6 LOJAS E SERVICOS NOVOS nos bairros, com
+  fachada, porta, interior 3D, catalogo, horario e
+  efeito real: ACADEMIA NEON (treino 1x/dia, plano
+  mensal de 30 dias), FARMACIA VIDA 24H (vitaminas
+  e kits de energia para a mochila), FLORICULTURA
+  LIRIO (presentes para a Luna e pedestres),
+  LIVRARIA & MUSICA PAGINA (livros, vinis, violao),
+  OFICINA & LAVA-CAR NEON (revisao de bike, lavagem
+  e funilaria leve do carro, recarga de patinete) e
+  IMOBILIARIA AURORA (alugar apartamento, comprar a
+  Cobertura Neon, seguro moradia e decoracao).
+  Todas tambem sao destino de taxi e aparecem no
+  mapa do celular.
+- COMPRAS MAIS COMPLETAS: MOCHILA de verdade no
+  celular (aba Mochila: itens com quantidade, usar
+  comida/vitamina, presentes), PROMOCAO DO DIA
+  (-25% numa loja, gira todo dia), FIDELIDADE por
+  loja (comprar gera pontos; 60/150/300 pts =
+  -5%/-10%/-15%) e ENCOMENDA para casa de itens
+  grandes/unicos (+$40, chega no dia seguinte).
+- PRESENTES: compre flores/cesta na Floricultura e
+  entregue conversando com a Luna (afinidade) ou
+  com pedestres na rua (reputacao).
+- CLIENTES NPC dentro das lojas, andando entre
+  prateleiras e vitrines e fazendo fila no caixa;
+  mais gente nos horarios de pico (10-13h e 17-20h).
+- Historia em segundo plano, Capitulo 1 como antes.
+
+NOVIDADES DA VERSAO 16 (mecanica: empregos e progressao)
+- EMPREGOS com carreira nos 6 locais: cassino
+  (anfitriao > crupie > gerente de salao), boate
+  (promoter > DJ > dono da noite), restaurante
+  (garcom > chef > socio), hotel (recepcionista >
+  concierge > gerente), loja (vendedor > personal
+  stylist > diretor de estilo) e concessionaria
+  (vendedor > consultor VIP > diretor VIP).
+  Candidate-se no balcao/menu do local. Um emprego
+  por vez, pode trocar (a carreira antiga fica
+  guardada). Turno com horario proprio, 3 clientes
+  com escolhas: cliente feliz = gorjeta. Salario +
+  gorjetas, XP por turno e promocao com requisito
+  de XP, turnos, reputacao/estilo. Faltar ao turno
+  avisa na primeira e tira reputacao depois.
+- PROGRESSAO DE VIDA: Novato > Conhecido >
+  Respeitado > Estrela da Avenida > Lenda de Neon,
+  por reputacao + estilo + patrimonio + capitulos.
+  Desbloqueia desconto na loja/hotel, festa VIP,
+  mesa VIP do cassino ($1.000), roupas exclusivas
+  e carros melhores. Veja nivel, barra e proximo
+  desbloqueio no celular, aba Vida. Titulo aparece
+  no HUD.
+- MORADIA: comeca em quarto simples no hotel.
+  Alugue um apartamento ($700) e depois compre a
+  Cobertura Neon ($25.000) no hotel ou no celular.
+  Dormir em casa acorda as 08:00 e da estilo todo
+  dia morando la.
+- CONTAS semanais todo dia 7, 14, 21...: moradia +
+  celular $40 + carro $80 (se tiver). Aviso no
+  celular; sem dinheiro, vira divida e a reputacao
+  cai ate pagar (aba Banco). Sem travar o jogo.
+- BANCO no celular: depositar/sacar, dinheiro
+  guardado protegido de desmaio e rendendo 1% por
+  semana. EXTRATO recente na aba Vida.
+- Tudo salvo: emprego, carreira, XP, moradia,
+  contas, banco, divida e extrato.
+
+NOVIDADES DA VERSAO 15 (mecanica primeiro, visual mantido)
+- DIA E NOITE de verdade: o relogio anda (1 minuto real
+  = 30 minutos de jogo). Amanhecer, dia, entardecer,
+  noite neon e madrugada, com ceu, sol/lua, estrelas,
+  letreiros, postes e farois acendendo a noite.
+- Transito e pedestres acompanham o horario: cheio a
+  noite, menos de dia e bem pouco de madrugada
+  (tambem ajuda o desempenho no tablet).
+- HORARIOS dos locais: loja 09-21h, concessionaria
+  09-19h, restaurante 11-23h, boate 20-04h, cassino e
+  hotel 24h. Porta fechada avisa o horario; objetivo
+  da historia nunca fica trancado.
+- ENERGIA cai com o tempo e com as atividades. Comer
+  e dormir recupera; dormir no hotel acorda as 08:00.
+  Se zerar, voce desmaia e acorda no hotel perdendo
+  um pouco de dinheiro.
+- EVENTOS todo dia (3 por dia, girando entre 5 tipos):
+  show na Praca da Fonte (20-22h, reputacao/estilo),
+  corrida de rua com aposta (19h), fichas dobradas no
+  cassino (21-23:30), liquidacao -40% na loja
+  (14-18h) e festa VIP na boate (23-01h, reputacao
+  25+). Marcador verde no minimapa e aviso na tela.
+- MISSOES secundarias no celular: entrega expressa,
+  corrida de taxi, panfletar conversando com
+  pedestres e fotografar 3 pontos da cidade.
+  Pagamento sobe com a reputacao; objetivo no HUD e
+  marcador amarelo no minimapa.
+- CELULAR completo com abas: Inicio, Mensagens
+  (Luna e Dante escrevem conforme o dia e os eventos,
+  com respostas que mexem afinidade/reputacao),
+  Missoes e Eventos do dia. Notificacao discreta
+  quando chega mensagem ou comeca evento.
+- Tudo salvo: hora, dia, eventos, missao ativa,
+  mensagens e energia.
+
+NOVIDADES DA VERSAO 14
+- TRANSITO de verdade: 10 carros circulando pela avenida,
+  pelas ruas transversais e ao redor da praca da fonte,
+  cada um na sua mao de direcao, virando nos cruzamentos,
+  com farois acesos, rodas girando e velocidades variadas
+  (esportivo, SUV, conversivel, limusine e ate taxi).
+- Os motoristas freiam se voce atravessar na frente ou se
+  houver carro parado, desviam devagar se voce bloquear a
+  rua e buzinam se encostar no seu carro. Sem dano por
+  enquanto: so um empurraozinho e o susto.
+- PEDESTRES: 15 pessoas andando pelas calcadas, atravessando
+  nas faixas, passeando ao redor da fonte e conversando em
+  duplas na porta da boate e na praca, com roupas e cabelos
+  variados e animacao de andar.
+- Chegue perto de um pedestre e aperte INTERAGIR para
+  conversar: pedir uma dica da cidade ou convidar para a
+  Boate Eclipse (+1 de reputacao). A Luna e o Dante continuam
+  tendo prioridade na conversa.
+- O minimapa mostra o transito em pontinhos azuis.
+- Seu carro agora fica estacionado junto ao meio-fio, fora
+  da faixa do transito.
+
+NOVIDADES DA VERSAO 13
+- Os 6 locais agora sao INTERIORES 3D de verdade: ao
+  entrar pela porta na rua, voce CAMINHA dentro do
+  salao em terceira pessoa, com a mesma camera e os
+  mesmos controles da cidade.
+- Cassino Neon: mesas de poquer, roleta no centro,
+  caca-niqueis com neon nas laterais, balcao de fichas,
+  bar e lustres dourados.
+- Loja de Roupas: araras com roupas coloridas,
+  manequins, provadores com cortina e espelho, balcao
+  caixa. Comprar roupa continua contando para o
+  Capitulo 1 com a Luna.
+- Concessionaria: salao com 4 carros em exposicao sobre
+  plataformas de marmore, balcao de vendas e lounge.
+  Catalogo e test drive continuam iguais.
+- Hotel Aurora: recepcao com parede de chaves,
+  elevadores de metal, lounge com sofas e lareira neon.
+- Boate Eclipse: pista de danca com placas luminosas
+  pulsantes, palco com DJ, globo espelhado, bar e
+  camarotes VIP. A cena do Dante continua na porta.
+- Restaurante Luxo: mesas com toalha, pratos e velas,
+  cozinha do chef ao fundo, adega e balcao de reservas.
+  O jantar com a Luna continua como estava.
+- Pontos brilhantes com letreiro mostram onde apertar
+  INTERAGIR; o menu de acoes abre sobre o 3D e fechar
+  o menu volta a andar pelo salao.
+- Porta de saida clara em cada local (letreiro SAIDA)
+  e botao SAIR no canto da tela: volta para a porta
+  do local na rua.
+- Colisoes nas paredes e moveis principais e camera
+  que fica dentro da sala, sem atravessar parede.
+
+NOVIDADES DA VERSAO 12
+- Cidade com texturas PBR de verdade (CC0 do Poly
+  Haven): asfalto com pedra, trincas e aspecto
+  molhado refletindo o neon, calcadas de pedra com
+  juntas, fachadas com concreto texturizado, vidros
+  das entradas com reflexo, janelas com moldura e
+  persiana, praca com piso de granito e fonte de
+  marmore, obelisco e postes de metal.
+- Luz e reflexos ajustados para a textura aparecer
+  a noite sem estourar o neon.
+
+NOVIDADES DA VERSAO 11
+- Capitulo 1 da historia, jogavel de ponta a ponta:
+  conheca a Luna na avenida (respostas charmosa,
+  engracada ou direta mudam afinidade/reputacao),
+  aceite o desafio de comprar roupa nova, mostre o
+  visual, jante com ela no Restaurante Luxo (ou
+  recuse e perca afinidade), va a Boate Eclipse e
+  encare o rival Dante (responder, ignorar ou apostar
+  $500 no torneio de poquer).
+- Caixa de dialogo estilo console, com opcoes no
+  controle/teclado/toque e camera enquadrando os dois.
+- Novo status AFINIDADE (coracoes) no HUD e no
+  CELULAR (botao novo), com contatos e escolhas.
+- Objetivo do capitulo no HUD, marcador rosa no
+  minimapa e bussola apontando para onde ir.
+- Progresso do capitulo salvo junto ao jogo.
+- Gancho para o Capitulo 2: torneio de poquer no
+  Cassino Neon contra o Dante.
+
+NOVIDADES DA VERSAO 10
+- O protagonista agora e realista, no mesmo padrao da
+  parceira (base humana MakeHuman): rosto, barba curta,
+  cabelo escuro arrumado, terno preto com camisa branca
+  e gravata, oculos de sol, relogio dourado e sapato
+  social. A cor do terno continua mudando com a roupa
+  comprada na loja.
+- Animacao de andar no esqueleto: balanco de bracos e
+  pernas, joelhos dobrando, giro leve do tronco e do
+  quadril. Parado, ele fica em pose natural.
+- A parceira realista da versao 9 continua na avenida,
+  do jeitinho que foi aprovada.
+
+NOVIDADES DA VERSAO 7
+- Nada de bloquinhos: personagem, carro, fachadas dos 6
+  locais, predios de fundo e palmeiras foram MODELADOS
+  no Blender (malhas com curvas e chanfros), em qualidade
+  de console, sem limitar pelo Android.
+- Personagem com proporcoes humanas: paleto com lapelas,
+  camisa, gravata, lenco no bolso, barba, oculos de sol,
+  relogio de ouro, maos e sapatos sociais. A cor do terno
+  continua mudando com a roupa comprada.
+- Carro com carroceria curva, vidros, grade cromada,
+  farois com projetores, espelhos, aerofolio e rodas com
+  raios que GIRAM ao dirigir (as da frente viram tambem).
+  Cor e tipo (SUV, limousine, conversivel) continuam.
+- Fachadas com volume: podio, entrada de vidro recuada,
+  marquise curva, colunas, floreiras, balizadores e coroa
+  escalonada com filete neon e antena.
+- Sombras, reflexo do ambiente, antialiasing e pintura do
+  carro com verniz (clearcoat), mirando visual de console.
+
+CONTINUA FUNCIONANDO
+- Cidade maior da versao 6: avenida longa, cruzamentos,
+  praca da fonte, minimapa e bussola.
+- Portas dos 6 estabelecimentos, agora com interior 3D.
+- Entrar, sair, dirigir e estacionar; test drive de 60s.
+- Ao sair de um local, voce volta para a porta dele em 3D.
+
+CONTROLES
+- Controle Xbox: analogico esquerdo anda/dirige,
+  analogico direito gira a camera, A interage, B menu.
+- Teclado: setas andam, Q/E giram a camera, Enter interage.
+- Toque: botoes de seta e INTERAGIR.
+
+TESTES
+Menu > TESTES DO JOGO confere cenas, imagens, modelos 3D,
+test drive, cidade maior, status, salvamento e missoes.
